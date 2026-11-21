@@ -1,0 +1,47 @@
+{
+  "number": "8",
+  "title": "Longest Repeating Character Replacement",
+  "video_file": "L8. Longest Repeating Character Replacement - 2 Pointers and Sliding Window Playlist.webm",
+  "chunks": [
+    {
+      "chunk_id": 32,
+      "number": "8",
+      "title": "Longest Repeating Character Replacement",
+      "video_file": "L8. Longest Repeating Character Replacement - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 0.0,
+      "end": 180.0,
+      "text": "LeetCode 424: Given string s and integer k, replace at most k characters to make the longest substring of same repeating letters.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 33,
+      "number": "8",
+      "title": "Longest Repeating Character Replacement",
+      "video_file": "L8. Longest Repeating Character Replacement - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 180.0,
+      "end": 650.0,
+      "text": "Core mathematical condition: In any valid window [left, right], window_length - max_frequency <= k.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 34,
+      "number": "8",
+      "title": "Longest Repeating Character Replacement",
+      "video_file": "L8. Longest Repeating Character Replacement - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 650.0,
+      "end": 1100.0,
+      "text": "Algorithm: Maintain max_frequency of any character in current window. If (right - left + 1) - max_frequency > k, shrink from left.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 35,
+      "number": "8",
+      "title": "Longest Repeating Character Replacement",
+      "video_file": "L8. Longest Repeating Character Replacement - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 1100.0,
+      "end": 1520.1,
+      "text": "Why max_frequency does not need to be decremented when shrinking left: Crucial interview insight for optimal O(N) performance.",
+      "course": "dsa"
+    }
+  ]
+}

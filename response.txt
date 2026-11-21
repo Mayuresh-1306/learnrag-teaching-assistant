@@ -1,0 +1,10 @@
+Hello! Here is where 'where is longest increasing substring' is covered in the course videos:
+
+▶ **Video 18: CSS Box Model - Margin, Padding & Borders**
+   • Timestamp 17:17 - 17:19 (1037.0s - 1039.0s): "And I will see you next time."
+   • Timestamp 17:15 - 17:17 (1035.0s - 1037.0s): "Thank you so much for watching this video."
+   • Timestamp 17:13 - 17:15 (1033.0s - 1035.0s): "And prepare to meet me in the next video."
+   • Timestamp 17:11 - 17:13 (1031.0s - 1033.0s): "Share the channel."
+   • Timestamp 17:09 - 17:11 (1029.0s - 1031.0s): "Subscribe to the channel."
+
+💡 Recommendation: Watch the relevant sections above to get a complete understanding of this concept!

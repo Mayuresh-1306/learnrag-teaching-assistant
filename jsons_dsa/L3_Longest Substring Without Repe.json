@@ -1,0 +1,57 @@
+{
+  "number": "3",
+  "title": "Longest Substring Without Repeating Characters",
+  "video_file": "L3. Longest Substring Without Repeating Characters - 2 Pointers and Sliding Window Playlist.webm",
+  "chunks": [
+    {
+      "chunk_id": 10,
+      "number": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "video_file": "L3. Longest Substring Without Repeating Characters - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 0.0,
+      "end": 150.0,
+      "text": "LeetCode 3: Find the length of the longest substring without repeating characters.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 11,
+      "number": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "video_file": "L3. Longest Substring Without Repeating Characters - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 150.0,
+      "end": 480.0,
+      "text": "Brute force checks all substrings using nested loops and a hash set, taking O(N^2) time.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 12,
+      "number": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "video_file": "L3. Longest Substring Without Repeating Characters - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 480.0,
+      "end": 900.0,
+      "text": "Better approach: Sliding window with hash set where left pointer increments one by one when a duplicate is found, taking O(2N) time.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 13,
+      "number": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "video_file": "L3. Longest Substring Without Repeating Characters - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 900.0,
+      "end": 1200.0,
+      "text": "Optimal O(N) approach: Use a hash map storing the last seen index of each character. When a duplicate is seen, jump the left pointer directly to max(left, last_index + 1).",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 14,
+      "number": "3",
+      "title": "Longest Substring Without Repeating Characters",
+      "video_file": "L3. Longest Substring Without Repeating Characters - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 1200.0,
+      "end": 1388.9,
+      "text": "Code walkthrough, edge cases (empty string, all identical characters), time complexity O(N), space complexity O(min(N, 256)).",
+      "course": "dsa"
+    }
+  ]
+}

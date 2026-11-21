@@ -1,0 +1,31 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Local IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Heavy raw un-remuxed MKV files (we use .mp4 and .webm for browser streaming)
+Videos/*.mkv
+Videos/*.part
+
+# Duplicate loose media in root (already cleanly stored in audios/ and jsons/)
+/*.mp3
+/*.mp3.json
+sample.mp3
+
+# Starter archive
+rag-based-ai-*/
+
+

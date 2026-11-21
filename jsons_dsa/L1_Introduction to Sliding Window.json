@@ -1,0 +1,67 @@
+{
+  "number": "1",
+  "title": "Introduction to Sliding Window and 2 Pointers - Templates - Patterns",
+  "video_file": "L1. Introduction to Sliding Window and 2 Pointers - Templates - Patterns.mp4",
+  "chunks": [
+    {
+      "chunk_id": 0,
+      "number": "1",
+      "title": "Introduction to Sliding Window and 2 Pointers - Templates - Patterns",
+      "video_file": "L1. Introduction to Sliding Window and 2 Pointers - Templates - Patterns.mp4",
+      "start": 0.0,
+      "end": 120.0,
+      "text": "Welcome to the Sliding Window and Two Pointers playlist. In this video we will discuss all 4 standard patterns and templates.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 1,
+      "number": "1",
+      "title": "Introduction to Sliding Window and 2 Pointers - Templates - Patterns",
+      "video_file": "L1. Introduction to Sliding Window and 2 Pointers - Templates - Patterns.mp4",
+      "start": 120.0,
+      "end": 450.0,
+      "text": "Pattern 1 is the Constant Window pattern. In this pattern, the window length k is fixed and we slide the window from left to right adding the next element and subtracting the previous element.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 2,
+      "number": "1",
+      "title": "Introduction to Sliding Window and 2 Pointers - Templates - Patterns",
+      "video_file": "L1. Introduction to Sliding Window and 2 Pointers - Templates - Patterns.mp4",
+      "start": 450.0,
+      "end": 850.0,
+      "text": "Pattern 2 is finding the Longest Subarray or Substring with a given condition. We expand the right pointer to satisfy the condition, and if violated, we shrink from the left pointer.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 3,
+      "number": "1",
+      "title": "Introduction to Sliding Window and 2 Pointers - Templates - Patterns",
+      "video_file": "L1. Introduction to Sliding Window and 2 Pointers - Templates - Patterns.mp4",
+      "start": 850.0,
+      "end": 1320.0,
+      "text": "Pattern 3 is finding the Shortest or Minimum Window satisfying a condition. Here we expand right until valid, then greedily shrink left while maintaining validity to find the minimum length.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 4,
+      "number": "1",
+      "title": "Introduction to Sliding Window and 2 Pointers - Templates - Patterns",
+      "video_file": "L1. Introduction to Sliding Window and 2 Pointers - Templates - Patterns.mp4",
+      "start": 1320.0,
+      "end": 1800.0,
+      "text": "Pattern 4 is Counting Subarrays with a given condition. Usually solved using the technique: count(k) = atMost(k) - atMost(k - 1).",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 5,
+      "number": "1",
+      "title": "Introduction to Sliding Window and 2 Pointers - Templates - Patterns",
+      "video_file": "L1. Introduction to Sliding Window and 2 Pointers - Templates - Patterns.mp4",
+      "start": 1800.0,
+      "end": 2214.3,
+      "text": "Summary of time complexity: Two pointers achieves O(N) or O(2N) time complexity instead of O(N^2) brute force because left and right pointers only move forward.",
+      "course": "dsa"
+    }
+  ]
+}

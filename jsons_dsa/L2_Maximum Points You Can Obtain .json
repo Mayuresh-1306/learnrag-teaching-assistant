@@ -1,0 +1,47 @@
+{
+  "number": "2",
+  "title": "Maximum Points You Can Obtain from Cards",
+  "video_file": "L2. Maximum Points You Can Obtain from Cards - 2 Pointers and Sliding Window Playlist.mp4",
+  "chunks": [
+    {
+      "chunk_id": 6,
+      "number": "2",
+      "title": "Maximum Points You Can Obtain from Cards",
+      "video_file": "L2. Maximum Points You Can Obtain from Cards - 2 Pointers and Sliding Window Playlist.mp4",
+      "start": 0.0,
+      "end": 95.0,
+      "text": "Problem explanation: You can take k cards from either the beginning or the end of the row to maximize total score.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 7,
+      "number": "2",
+      "title": "Maximum Points You Can Obtain from Cards",
+      "video_file": "L2. Maximum Points You Can Obtain from Cards - 2 Pointers and Sliding Window Playlist.mp4",
+      "start": 95.0,
+      "end": 280.0,
+      "text": "Brute force recursion tries picking from start or end at each step, giving exponential 2^k time complexity.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 8,
+      "number": "2",
+      "title": "Maximum Points You Can Obtain from Cards",
+      "video_file": "L2. Maximum Points You Can Obtain from Cards - 2 Pointers and Sliding Window Playlist.mp4",
+      "start": 280.0,
+      "end": 480.0,
+      "text": "Optimal Sliding Window: Start by taking all k cards from the left. Then iteratively remove one card from the left and add one card from the right end, maintaining the max sum.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 9,
+      "number": "2",
+      "title": "Maximum Points You Can Obtain from Cards",
+      "video_file": "L2. Maximum Points You Can Obtain from Cards - 2 Pointers and Sliding Window Playlist.mp4",
+      "start": 480.0,
+      "end": 672.4,
+      "text": "Code walkthrough and time complexity: O(2k) time complexity and O(1) auxiliary space, passing all LeetCode test cases.",
+      "course": "dsa"
+    }
+  ]
+}

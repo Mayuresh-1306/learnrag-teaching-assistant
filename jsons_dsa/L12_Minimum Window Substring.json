@@ -1,0 +1,47 @@
+{
+  "number": "12",
+  "title": "Minimum Window Substring",
+  "video_file": "L12. Minimum Window Substring - 2 Pointers and Sliding Window Playlist.webm",
+  "chunks": [
+    {
+      "chunk_id": 47,
+      "number": "12",
+      "title": "Minimum Window Substring",
+      "video_file": "L12. Minimum Window Substring - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 0.0,
+      "end": 200.0,
+      "text": "LeetCode 76 (Hard): Find the minimum window substring of s such that every character in t (including duplicates) is included in the window.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 48,
+      "number": "12",
+      "title": "Minimum Window Substring",
+      "video_file": "L12. Minimum Window Substring - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 200.0,
+      "end": 750.0,
+      "text": "Two pointers with frequency map of t and matched counter: Expand right pointer until all characters of t are matched.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 49,
+      "number": "12",
+      "title": "Minimum Window Substring",
+      "video_file": "L12. Minimum Window Substring - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 750.0,
+      "end": 1250.0,
+      "text": "Shrinking phase: Once window is valid, contract left pointer as much as possible while maintaining validity, updating min_len and start_index at each step.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 50,
+      "number": "12",
+      "title": "Minimum Window Substring",
+      "video_file": "L12. Minimum Window Substring - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 1250.0,
+      "end": 1625.7,
+      "text": "Edge cases: t longer than s, no valid window, case sensitivity. Final Time Complexity: O(2 * |s| + |t|) = O(|s| + |t|), Space: O(128) = O(1).",
+      "course": "dsa"
+    }
+  ]
+}

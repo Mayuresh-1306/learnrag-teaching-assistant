@@ -1,0 +1,47 @@
+{
+  "number": "6",
+  "title": "Longest Substring With At Most K Distinct Characters",
+  "video_file": "L6. Longest Substring With At Most K Distinct Characters - 2 Pointers and Sliding Window Playlist.webm",
+  "chunks": [
+    {
+      "chunk_id": 24,
+      "number": "6",
+      "title": "Longest Substring With At Most K Distinct Characters",
+      "video_file": "L6. Longest Substring With At Most K Distinct Characters - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 0.0,
+      "end": 150.0,
+      "text": "Generalized version of Fruit into Baskets: Find longest substring containing at most k distinct characters.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 25,
+      "number": "6",
+      "title": "Longest Substring With At Most K Distinct Characters",
+      "video_file": "L6. Longest Substring With At Most K Distinct Characters - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 150.0,
+      "end": 550.0,
+      "text": "Hash map frequency tracking: As right pointer iterates from 0 to N-1, update frequency of s[right].",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 26,
+      "number": "6",
+      "title": "Longest Substring With At Most K Distinct Characters",
+      "video_file": "L6. Longest Substring With At Most K Distinct Characters - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 550.0,
+      "end": 950.0,
+      "text": "When map.size() > k, decrement frequency of s[left]. If count becomes 0, remove key from map and increment left.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 27,
+      "number": "6",
+      "title": "Longest Substring With At Most K Distinct Characters",
+      "video_file": "L6. Longest Substring With At Most K Distinct Characters - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 950.0,
+      "end": 1291.7,
+      "text": "Complexity analysis: Time O(N) and Space O(k). Edge case where k == 0 or k >= string length.",
+      "course": "dsa"
+    }
+  ]
+}

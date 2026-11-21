@@ -1,0 +1,47 @@
+{
+  "number": "9",
+  "title": "Binary Subarrays With Sum",
+  "video_file": "L9. Binary Subarrays With Sum - 2 Pointers and Sliding Window Playlist.webm",
+  "chunks": [
+    {
+      "chunk_id": 36,
+      "number": "9",
+      "title": "Binary Subarrays With Sum",
+      "video_file": "L9. Binary Subarrays With Sum - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 0.0,
+      "end": 170.0,
+      "text": "Problem: Given binary array nums and integer goal, return number of non-empty subarrays with sum equal to goal.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 37,
+      "number": "9",
+      "title": "Binary Subarrays With Sum",
+      "video_file": "L9. Binary Subarrays With Sum - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 170.0,
+      "end": 550.0,
+      "text": "Prefix sum + Hash map approach: Store prefix sum frequencies to achieve O(N) time and O(N) space.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 38,
+      "number": "9",
+      "title": "Binary Subarrays With Sum",
+      "video_file": "L9. Binary Subarrays With Sum - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 550.0,
+      "end": 950.0,
+      "text": "Optimal Sliding Window: Exact sum count(goal) = atMost(goal) - atMost(goal - 1). Helper function atMost(x) counts subarrays with sum <= x in O(N) and O(1) space.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 39,
+      "number": "9",
+      "title": "Binary Subarrays With Sum",
+      "video_file": "L9. Binary Subarrays With Sum - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 950.0,
+      "end": 1226.9,
+      "text": "Complete implementation with handle for goal == 0 edge case, saving memory compared to hash maps.",
+      "course": "dsa"
+    }
+  ]
+}

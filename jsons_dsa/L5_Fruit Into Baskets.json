@@ -1,0 +1,47 @@
+{
+  "number": "5",
+  "title": "Fruit Into Baskets",
+  "video_file": "L5. Fruit Into Baskets - 2 Pointers and Sliding Window Playlist.webm",
+  "chunks": [
+    {
+      "chunk_id": 20,
+      "number": "5",
+      "title": "Fruit Into Baskets",
+      "video_file": "L5. Fruit Into Baskets - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 0.0,
+      "end": 200.0,
+      "text": "Problem explanation: You have two baskets, each can only hold one type of fruit. Find the maximum number of fruits you can pick in a continuous row.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 21,
+      "number": "5",
+      "title": "Fruit Into Baskets",
+      "video_file": "L5. Fruit Into Baskets - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 200.0,
+      "end": 700.0,
+      "text": "Problem translation: Find the length of the longest subarray with at most 2 distinct numbers/types.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 22,
+      "number": "5",
+      "title": "Fruit Into Baskets",
+      "video_file": "L5. Fruit Into Baskets - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 700.0,
+      "end": 1250.0,
+      "text": "Two pointers with frequency map: Expand right pointer and insert fruit into hash map. While map.size() > 2, decrement fruit frequency at left pointer and shrink left.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 23,
+      "number": "5",
+      "title": "Fruit Into Baskets",
+      "video_file": "L5. Fruit Into Baskets - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 1250.0,
+      "end": 1801.4,
+      "text": "Optimizing to strict O(N): Only move left by 1 step when size > 2 so window size never decreases. Space complexity O(1) since map holds at most 3 entries.",
+      "course": "dsa"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "number": "11",
+  "title": "Subarray with k different integers",
+  "video_file": "L11. Subarray with k different integers - 2 Pointers and Sliding Window Playlist.webm",
+  "chunks": [
+    {
+      "chunk_id": 43,
+      "number": "11",
+      "title": "Subarray with k different integers",
+      "video_file": "L11. Subarray with k different integers - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 0.0,
+      "end": 160.0,
+      "text": "Hard LeetCode 992: Given array of integers, return number of good subarrays with exactly k different integers.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 44,
+      "number": "11",
+      "title": "Subarray with k different integers",
+      "video_file": "L11. Subarray with k different integers - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 160.0,
+      "end": 580.0,
+      "text": "Why direct sliding window fails for exact k: Shrinking left pointer can miss valid subarrays.",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 45,
+      "number": "11",
+      "title": "Subarray with k different integers",
+      "video_file": "L11. Subarray with k different integers - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 580.0,
+      "end": 950.0,
+      "text": "The Master Template: exact(k) = atMost(k) - atMost(k - 1). In atMost(k), count subarrays ending at right pointer with at most k distinct integers: count += (right - left + 1).",
+      "course": "dsa"
+    },
+    {
+      "chunk_id": 46,
+      "number": "11",
+      "title": "Subarray with k different integers",
+      "video_file": "L11. Subarray with k different integers - 2 Pointers and Sliding Window Playlist.webm",
+      "start": 950.0,
+      "end": 1248.1,
+      "text": "Code walkthrough, testing on LeetCode, Time: O(2N) = O(N), Space: O(N) for hash map.",
+      "course": "dsa"
+    }
+  ]
+}

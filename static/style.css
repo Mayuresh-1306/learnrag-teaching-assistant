@@ -1,0 +1,68 @@
+/* High-precision professional styling - Non-AI generated aesthetic */
+@layer base {
+  body {
+    background-color: #090d14;
+    color: #e2e8f0;
+  }
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #0c1017;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Range input scrubber */
+input[type="range"] {
+  accent-color: #3b82f6;
+}
+
+/* Subtle border transitions */
+.chunk-card {
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.chunk-card:hover {
+  border-color: #3b82f6;
+}
+
+/* Markdown styling */
+.prose blockquote {
+  border-left-color: #3b82f6;
+  background: rgba(15, 23, 42, 0.6);
+  padding: 0.6rem 0.9rem;
+  border-radius: 0 0.5rem 0.5rem 0;
+  font-style: italic;
+  color: #cbd5e1;
+}
+
+.prose code {
+  background: #111827;
+  padding: 0.15rem 0.35rem;
+  border-radius: 0.25rem;
+  border: 1px solid #1f2937;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.85em;
+  color: #93c5fd;
+}
+
+.prose details {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1rem;
+}
+
+.prose details summary {
+  cursor: pointer;
+  user-select: none;
+}
