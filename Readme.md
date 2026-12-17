@@ -2,6 +2,9 @@
 
 An autonomous, multi-course Retrieval-Augmented Generation (RAG) platform that indexes video and audio lectures and provides sub-second semantic retrieval with timestamp deep-linking.
 
+🌐 **Live Demo:** [https://learnrag-teaching-assistant.onrender.com/](https://learnrag-teaching-assistant.onrender.com/)  
+*(Note: Hosted on Render's free tier—initial wake-up may take ~30 seconds if inactive.)*
+
 ---
 
 ## 📚 Supported Course Curriculums
